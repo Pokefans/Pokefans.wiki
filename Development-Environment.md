@@ -20,7 +20,12 @@ These steps are necessary to go debugging:
 5. run xsp4
 
 ## Mac OSX
-I have no idea. But it should be similar to Linux, except you don't have a package manager and are left to yourself. If you have a working setup, edit this.
+1. Download Visual Studio Community for Mac
+2. Clone the Project
+3. Open it
+4. Edit the connection string in Web.config
+5. Run the migrations (use mono dbtool.exe Update-Database from the command line)
+6. Run the project
 
 # Code-Style
 
