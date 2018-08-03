@@ -12,8 +12,7 @@ These steps are necessary to go debugging:
 9. Now run the project again, and you're good to go.
 
 ## Linux
-1. Download and Install mono
-2. If my [Pull-Request](https://github.com/mono/mono/pull/1812) isn't merged at the time of reading AND mono hasn't already incorporated the whole System.Web-Assembly, you need to apply my patch to a source tree and rebuild.
+1. Download and Install mono. Any recent-ish mono should suffice. If you're using a mono build from 2016 or earlier, you're out of luck but should probably ask yourself what you are doing in the first place.
 2. Download and Install monodevelop
 3. If not already present, install xsp (hint: you have to compile it too if you have compiled mono yourself)
 4. Clone and Build the Project
